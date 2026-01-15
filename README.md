@@ -7,6 +7,7 @@ Unofficial julia wrapper for Thermopack
 ## Installation
 
 on the julia REPL, type:
+
 ```julia
 julia> using Pkg; Pkg.add(url="https://github.com/longemen3000/thermopack.jl", rev="main")
 ```

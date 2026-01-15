@@ -2,7 +2,7 @@
 
 [![Build Status](https://github.com/longemen3000/Thermopack.jl/actions/workflows/CI.yml/badge.svg?branch=main)](https://github.com/longemen3000/Thermopack.jl/actions/workflows/CI.yml?query=branch%3Amain)
 
-Unofficial wrapper for Thermopack
+Unofficial julia wrapper for Thermopack
 
 ## Installation
 
@@ -18,3 +18,6 @@ model = SRK(["C3","NC4"])
 tpflash!(model,t,p,x)
 ```
 
+## Licence
+
+The wrapper is under the MIT licence. Thermopack is under the Apache 2.0 licence.
